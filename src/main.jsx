@@ -4,8 +4,8 @@ import { words, categoryNames } from './words';
 import './style.css';
 import './manage.css';
 
-const KEY='romi-arabic-bloom-v1';
-const LIST_KEY='romi-arabic-bloom-list-v1';
+const KEY='romi-arabic-bloom-test-2-dec-26-v1';
+const LIST_KEY='romi-arabic-bloom-test-2-dec-26-list-v1';
 const load=()=>{try{return JSON.parse(localStorage.getItem(KEY))||{}}catch{return {}}};
 const defaultSelected=words.map(w=>w.id);
 const loadList=()=>{try{const saved=JSON.parse(localStorage.getItem(LIST_KEY));if(!saved||!Array.isArray(saved.selected)||!Array.isArray(saved.custom))return{selected:defaultSelected,custom:[]};return saved}catch{return{selected:defaultSelected,custom:[]}}};
